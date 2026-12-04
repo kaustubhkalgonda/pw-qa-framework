@@ -76,7 +76,11 @@ The trace viewer shows each action, DOM snapshots, network calls and console out
 
 - [x] API tests with `httpx`, including JSON-schema contract checks
 - [x] Allure reporting
-- [ ] Allure steps, feature/story labels and failure attachments (screenshot, trace)
-- [ ] GitHub Actions CI across Chromium, Firefox and WebKit
+- [x] Screenshot attached to Allure on UI test failure
+- [x] GitHub Actions CI (Chromium)
+- [ ] Allure steps and feature/story labels
+- [ ] Attach Playwright trace to Allure on failure
+- [ ] Multi-browser CI matrix (Firefox and WebKit)
+- [ ] Publish the Allure HTML report to GitHub Pages
 - [ ] Docker image for a reproducible test run
 - [ ] Parallel execution with `pytest-xdist`
