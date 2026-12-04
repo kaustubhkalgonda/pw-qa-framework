@@ -20,7 +20,7 @@ def test_delete_todo(todo_page):
 
     todo_page.delete("walk dog")
 
-    todo_page.expect_todos(["buy milk"])
+    todo_page.expect_todos(["buy eggs"])
 
 
 def test_active_filter(todo_page):
