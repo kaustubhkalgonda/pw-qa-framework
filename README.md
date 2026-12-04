@@ -73,7 +73,7 @@ The trace viewer shows each action, DOM snapshots, network calls and console out
 ## Roadmap
 
 - [x] API tests with `httpx`, including JSON-schema contract checks
-- [x] HTML and Allure reporting
+- [x] Allure reporting
 - [ ] Allure steps, feature/story labels and failure attachments (screenshot, trace)
 - [ ] GitHub Actions CI across Chromium, Firefox and WebKit
 - [ ] Docker image for a reproducible test run

@@ -3,6 +3,5 @@ __pycache__/
 .pytest_cache/
 test-results/
 .idea/
-reports/
 allure-results/
 allure-report/
