@@ -1,3 +1,5 @@
+![Tests](https://github.com/kaustubhkalgonda/pw-qa-framework/actions/workflows/tests.yml/badge.svg)
+
 # pw-qa-framework
 
 A small test automation framework built with **Playwright (Python)** and **pytest**. It tests the public [TodoMVC demo app](https://demo.playwright.dev/todomvc).
